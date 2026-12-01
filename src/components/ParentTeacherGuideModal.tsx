@@ -112,7 +112,7 @@ export const ParentTeacherGuideModal: React.FC<ParentTeacherGuideModalProps> = (
                 <strong>Gunakan Fitur Suara (TTS):</strong> Klik ikon pengeras suara agar instruksi dibacakan otomatis bila anak belum lancar membaca.
               </li>
               <li>
-                <strong>Kaitkan dengan Rutinitas Rumah:</strong> Mainkan mode "Algoritma Sehari-hari" untuk menunjukkan sikat gigi & membuat roti juga adalah algoritma!
+                <strong>Kaitkan dengan Rutinitas Rumah:</strong> Mainkan mode "Algoritma Sehari-hari" untuk menunjukkan memakai sepatu & membuat roti juga adalah algoritma!
               </li>
             </ul>
           </div>
