@@ -94,7 +94,7 @@ export const StoryRoutineGame: React.FC<StoryRoutineGameProps> = ({
             }`}
           >
             <span>{routine.icon}</span>
-            <span>{routine.title.split(" ")[1]}</span>
+            <span>{routine.title.replace(/^Algoritma\s+/, "").replace(/\s+\S+$/u, "")}</span>
           </button>
         ))}
       </div>
@@ -133,7 +133,7 @@ export const StoryRoutineGame: React.FC<StoryRoutineGameProps> = ({
       <div className="bg-white/90 p-4 md:p-6 rounded-3xl shadow-xl border-4 border-indigo-200 flex flex-col gap-4">
         <div className="flex items-center justify-between">
           <span className="text-xs md:text-sm font-extrabold text-indigo-900 flex items-center gap-1.5">
-            <span>🎯</span> Susun dari Urutan Langkah 1 ke Langkah 4:
+            <span>🎯</span> Susun dari Urutan Langkah 1 ke Langkah {activeRoutine.steps.length}:
           </span>
           <span className="text-xs text-slate-500">
             Gunakan tombol ⬆️ ⬇️ untuk menukar posisi
